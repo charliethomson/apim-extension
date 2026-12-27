@@ -25,7 +25,7 @@ checksum = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
 [[package]]
 name = "kiln"
 version = "0.0.1"
-source = "git+ssh://git@github.com/charliethomson/kiln.git#eaad46731b39af829b81c27b95989b45a64fe6d8"
+source = "git+ssh://git@github.com/charliethomson/kiln.git#43bf906f00869bf15ffe703c9ec87ca8a97143b3"
 dependencies = [
  "kiln-dsl-core",
  "kiln-recipe-git",
@@ -35,7 +35,7 @@ dependencies = [
 [[package]]
 name = "kiln-dsl-core"
 version = "0.0.1"
-source = "git+ssh://git@github.com/charliethomson/kiln.git#eaad46731b39af829b81c27b95989b45a64fe6d8"
+source = "git+ssh://git@github.com/charliethomson/kiln.git#43bf906f00869bf15ffe703c9ec87ca8a97143b3"
 dependencies = [
  "camino",
  "liberror",
@@ -46,7 +46,7 @@ dependencies = [
 [[package]]
 name = "kiln-recipe-git"
 version = "0.0.1"
-source = "git+ssh://git@github.com/charliethomson/kiln.git#eaad46731b39af829b81c27b95989b45a64fe6d8"
+source = "git+ssh://git@github.com/charliethomson/kiln.git#43bf906f00869bf15ffe703c9ec87ca8a97143b3"
 dependencies = [
  "kiln-dsl-core",
 ]
@@ -54,7 +54,7 @@ dependencies = [
 [[package]]
 name = "kiln-recipe-node"
 version = "0.0.1"
-source = "git+ssh://git@github.com/charliethomson/kiln.git#eaad46731b39af829b81c27b95989b45a64fe6d8"
+source = "git+ssh://git@github.com/charliethomson/kiln.git#43bf906f00869bf15ffe703c9ec87ca8a97143b3"
 dependencies = [
  "kiln-dsl-core",
 ]
@@ -62,7 +62,7 @@ dependencies = [
 [[package]]
 name = "libci"
 version = "0.0.1"
-source = "git+ssh://git@github.com/charliethomson/libci.git#4017ab89821a3048eed808a424238715cf095dec"
+source = "git+ssh://git@github.com/charliethomson/libci.git#78ca8252e1d7bd77ecf767824222526bdc526dce"
 dependencies = [
  "kiln",
  "serde_json",

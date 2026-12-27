@@ -302,7 +302,7 @@ steps:
         # and whether it landed.
         _log "kiln_job_duration_seconds{repo=\"$_repo\",pipeline=\"$_pipeline\",job=\"$_job\",agent=\"$_agent\",outcome=\"$_outcome\"} = $${_dur}s"
 
-        # OTLP_ENDPOINT is the name standards/docs/observability.md uses. Woodpecker
+        # OTLP_ENDPOINT is the name https://standards.thmsn.dev/d/observability uses. Woodpecker
         # has no repository-level variable, so the fleet sets it once, server-wide, with
         # WOODPECKER_ENVIRONMENT; that also keeps the collector's address out of every
         # generated file. There is deliberately no default: `localhost:4318` pushed into
